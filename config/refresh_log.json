@@ -1,14 +1,5 @@
 [
   {
-    "ran_at": "2026-09-07T07:13:46.710710+00:00",
-    "source": "fallback",
-    "products": 0,
-    "refreshed": 0,
-    "price_changes": [],
-    "dead_images": [],
-    "errors": 0
-  },
-  {
     "ran_at": "2026-09-08T07:09:26.230462+00:00",
     "source": "fallback",
     "products": 0,
@@ -802,6 +793,15 @@
   },
   {
     "ran_at": "2026-12-06T10:09:12.893235+00:00",
+    "source": "fallback",
+    "products": 0,
+    "refreshed": 0,
+    "price_changes": [],
+    "dead_images": [],
+    "errors": 0
+  },
+  {
+    "ran_at": "2026-12-07T11:16:40.476587+00:00",
     "source": "fallback",
     "products": 0,
     "refreshed": 0,
