@@ -954,9 +954,9 @@
     "status": "tentative_dead"
   },
   "B08T1Y9V8K": {
-    "checked_at": "2026-12-07T16:31:52.935595+00:00",
-    "http_status": 200,
-    "fail_count": 8,
+    "checked_at": "2026-12-22T12:20:05.351030+00:00",
+    "http_status": 404,
+    "fail_count": 9,
     "status": "dead_asin",
     "last_block_at": "2026-12-07T16:31:52.935595+00:00",
     "image_url": ""
@@ -1215,9 +1215,9 @@
     "status": "tentative_dead"
   },
   "B0BZ4WL7Q9": {
-    "checked_at": "2026-12-07T16:31:59.906780+00:00",
+    "checked_at": "2026-12-22T12:20:14.059240+00:00",
     "http_status": 404,
-    "fail_count": 9,
+    "fail_count": 10,
     "status": "dead_asin",
     "last_block_at": "2026-11-23T15:33:20.707737+00:00",
     "image_url": ""
@@ -1648,7 +1648,7 @@
     "last_ok_at": "2026-12-13T19:40:09.879961+00:00"
   },
   "B07YVYZ93C": {
-    "checked_at": "2026-12-21T12:30:17.773391+00:00",
+    "checked_at": "2026-12-22T12:20:00.852849+00:00",
     "http_status": 200,
     "status": "no_image",
     "last_block_at": "2026-12-19T10:25:46.858906+00:00"
@@ -2158,7 +2158,7 @@
     "last_ok_at": "2026-12-04T05:41:18.071023+00:00"
   },
   "B08KZ6MDTV": {
-    "checked_at": "2026-12-21T12:30:22.615583+00:00",
+    "checked_at": "2026-12-22T12:20:03.737571+00:00",
     "http_status": 200,
     "status": "no_image",
     "last_block_at": "2026-12-21T12:30:22.615583+00:00"
@@ -2201,11 +2201,11 @@
     "last_ok_at": "2026-12-04T05:41:27.158588+00:00"
   },
   "B09WTKNR8G": {
-    "checked_at": "2026-12-07T16:31:56.363888+00:00",
-    "http_status": 200,
+    "checked_at": "2026-12-22T12:20:09.742757+00:00",
+    "http_status": 404,
     "status": "dead_asin",
     "last_block_at": "2026-12-07T16:31:56.363888+00:00",
-    "fail_count": 6,
+    "fail_count": 7,
     "image_url": ""
   },
   "B09Z6CRHJ6": {
@@ -2281,7 +2281,7 @@
     "last_ok_at": "2026-11-05T12:55:05.749112+00:00"
   },
   "B0DJCF5L53": {
-    "checked_at": "2026-12-21T12:30:54.418270+00:00",
+    "checked_at": "2026-12-22T12:20:16.953283+00:00",
     "http_status": 200,
     "status": "no_image",
     "last_block_at": "2026-12-19T10:26:37.888081+00:00"
@@ -2314,7 +2314,7 @@
     "last_block_at": "2026-12-06T14:06:15.666109+00:00"
   },
   "B0BH2WGL6M": {
-    "checked_at": "2026-12-21T12:30:42.421693+00:00",
+    "checked_at": "2026-12-22T12:20:12.452802+00:00",
     "http_status": 200,
     "status": "no_image",
     "last_block_at": "2026-12-21T12:30:42.421693+00:00"
@@ -2625,13 +2625,13 @@
     "image_url": ""
   },
   "B01992PM6G": {
-    "checked_at": "2026-12-21T12:29:42.332845+00:00",
+    "checked_at": "2026-12-22T12:19:57.797647+00:00",
     "http_status": 200,
-    "status": "no_image",
+    "status": "ok",
     "last_block_at": "2026-12-05T13:56:24.059814+00:00",
-    "image_url": "",
-    "fail_count": 5,
-    "last_ok_at": "2026-07-20T07:53:30.527528+00:00"
+    "image_url": "https://m.media-amazon.com/images/I/71FL5vyzgZL._AC_SL1500_.jpg",
+    "fail_count": 0,
+    "last_ok_at": "2026-12-22T12:19:57.797647+00:00"
   },
   "B01AVDVHTI": {
     "checked_at": "2026-12-21T12:29:43.880058+00:00",
@@ -3282,7 +3282,7 @@
     "last_ok_at": "2026-12-12T20:18:23.171411+00:00"
   },
   "B09M5DK78R": {
-    "checked_at": "2026-12-21T12:30:35.795268+00:00",
+    "checked_at": "2026-12-22T12:20:08.136777+00:00",
     "http_status": 200,
     "status": "no_image",
     "last_block_at": "2026-12-21T12:30:35.795268+00:00"
